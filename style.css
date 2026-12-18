@@ -58,6 +58,8 @@ mark { background: linear-gradient(transparent 58%, var(--coral-soft) 58%, var(-
 .nav-links a { padding: 5px 12px; border-radius: 8px; font-size: 14px; color: var(--ink-2); background: none; transition: color 0.2s, background 0.2s; }
 .nav-links a:hover { color: var(--ink); background: var(--line-2); }
 .nav-links a.active { color: var(--teal); background: var(--teal-soft); }
+.nav-links a.nav-ext { margin-left: 6px; color: var(--coral); border: 1px solid var(--coral-soft); }
+.nav-links a.nav-ext:hover { background: var(--coral-soft); color: var(--coral); }
 /* ============ Layout ============ */
 .layout { max-width: 1120px; margin: 0 auto; padding: 28px 28px 0; display: grid; grid-template-columns: 290px 1fr; gap: 56px; align-items: start; }
 .sidebar { position: sticky; top: 84px; }
